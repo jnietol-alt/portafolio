@@ -1,0 +1,143 @@
+body{
+
+    margin: 0px;
+}
+.contenidor{
+width: 1716px;
+margin: auto;
+}
+.nav{
+    height: 166px;
+
+}
+.friends{
+    height: 180px;
+    width: 1300px;
+    margin: auto;
+
+}
+.pics{
+    height: 1860px;
+    background-color: palevioletred;
+}
+
+.logo{
+    width: 263px;
+    height: 73px;
+    background-color: white;
+    float: left;
+    background-image: url(../img/ifpagram_03.jpg);
+    margin: 50px 0 0 0;
+
+}
+.menu{
+    width:357px ;
+    height: 73px;
+    float: left;
+    ackground-image: url(../img/ifpagram_05.jpg);
+    margin: 50px 0 0 417px;
+    background-color: white
+}
+.menu ul li{
+    width: 40px;
+    height: 40px;
+    margin:  0 15px;
+    float: left;
+    display: block;
+    background-image: url(../img/ifpagram_03\ copia.jpg);
+}
+.inici{
+    background-position: -12px -10px;
+}
+.cerca{
+    background-position: -96px -10px;
+}
+.directes{
+    background-position: -180px -10px;
+}
+.favorits{
+    background-position: -264px -10px;
+}
+.menu ul{
+    margin: 0;
+}
+.perfil{
+    width: 80px;
+    height: 120px;
+    margin: 20px;
+    float: left;
+    text-align: center;
+    opacity:0.6 ;
+}
+.foto{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-image: url(../img/perfil.jpg);
+    background-size: cover;
+    border: white 3px solid;
+    box-shadow: 4px 4px 4px palevioletred;
+}
+
+.nana{
+    background-image: url(../img/miki.jpg);
+}
+.juju{
+    background-image: url(../img/juju.png);
+}
+.alba{
+    background-image: url(../img/vanesa.png);
+}
+.genis{
+    background-image: url(../img/genis.jpg);
+}
+.iris{
+    background-image: url(../img/iris.png);
+}
+.vanesa{
+    background-image: url(../img/alba.png);
+}
+.jana{
+    background-image: url(../img/jana.png);
+}
+.miki{
+    background-image: url(../img/anna.png);
+}
+.dani{
+    background-image: url(../img/dani.png);
+}
+.potopips{
+    background-image: url(../img/potopips.png);
+}
+
+.nom{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.afegir{
+    width: 20px;
+    height: 20px;
+    background: pink;
+    border-radius: 50%;
+    border: 4px solid white;
+    line-height: 19px;
+    position: relative;
+    left: 60px;
+    top: -80px;
+    color: white;
+}
+.perfil:hover{
+    opacity: 1;
+}
+.menu ul li:hover{
+    opacity: 0.6;
+}
+.post{
+    width: 536px;
+    height: 620px;
+    background: bisque;
+}
+.image{
+    width: 536px;
+    height: 536px;
+    background-image: url(../img/ifpagram_14.jpg);
+}

@@ -1,0 +1,76 @@
+.htmlNoPages .gwd-motion-path-mots-anim-x {
+  --gwd-motion-path: {
+    "tangentFollowing":false, "sections":[ {
+      "controlPoints": ["-8px", "1px", "234.98px", "-24.74px", "378.02px", "116.74px", "419px", "429px"], "startTimeMs": 0, "endTimeMs": 1100, "easing": "ease-out"
+    }
+    , {
+      "controlPoints": ["419px", "429px", "744.8px", "399.27px", "904.81px", "250.67px", "882px", "-29px"], "startTimeMs": 1100, "endTimeMs": 2000, "easing": "ease-in"
+    }
+    ], "positionTol":0.5, "angleTol":1, "optimizationLevel":0
+  }
+  ;
+  animation: 2s linear 0s 1 normal forwards running gwd-motion-path-mots-keys-x;
+  transform: translate3d(-8px, 0px, 0px);
+}
+@keyframes gwd-motion-path-mots-keys-x {
+  0% {
+    transform: translate3d(-8px, 0px, 0px);
+    animation-timing-function: cubic-bezier(0.3123, 0.3519, 0.6364, 0.7002);
+  }
+  12.38% {
+    transform: translate3d(220.53px, 0px, 0px);
+    animation-timing-function: cubic-bezier(0.164, 0.5323, 0.3772, 1.0021);
+  }
+  55% {
+    transform: translate3d(419px, 0px, 0px);
+    animation-timing-function: cubic-bezier(0.4661, 0.0254, 0.7961, 0.65);
+  }
+  62.88% {
+    transform: translate3d(455.03px, 0px, 0px);
+    animation-timing-function: cubic-bezier(0.4042, 0.2489, 0.6838, 0.6556);
+  }
+  85.38% {
+    transform: translate3d(777.28px, 0px, 0px);
+    animation-timing-function: cubic-bezier(0.1726, 0.3415, 0.4957, 1.1572);
+  }
+  100% {
+    transform: translate3d(882px, 0px, 0px);
+  }
+}
+.htmlNoPages .gwd-motion-path-mots-anim-y {
+  animation: 2s linear 0s 1 normal forwards running gwd-motion-path-mots-keys-y;
+  transform: translate3d(0px, 1px, 0px);
+}
+@keyframes gwd-motion-path-mots-keys-y {
+  0% {
+    transform: translate3d(0px, 1px, 0px);
+    animation-timing-function: cubic-bezier(0.4965, -0.2019, 0.8308, 0.6704);
+  }
+  17.88% {
+    transform: translate3d(0px, 99.2px, 0px);
+    animation-timing-function: cubic-bezier(0.3136, 0.3463, 0.5964, 0.7515);
+  }
+  45.38% {
+    transform: translate3d(0px, 395.89px, 0px);
+    animation-timing-function: cubic-bezier(0.2041, 0.35, 0.5339, 0.9746);
+  }
+  55% {
+    transform: translate3d(0px, 429px, 0px);
+    animation-timing-function: cubic-bezier(0.6481, -0.0138, 0.8318, 0.4456);
+  }
+  88.75% {
+    transform: translate3d(0px, 241.08px, 0px);
+    animation-timing-function: cubic-bezier(0.3685, 0.2935, 0.6911, 0.6459);
+  }
+  100% {
+    transform: translate3d(0px, -29px, 0px);
+  }
+}
+[data-gwd-motion-path-node] {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}

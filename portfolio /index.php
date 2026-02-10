@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio Website</title>
     <meta author="Nana">
-    <link rel="stylesheet" href="../css/style.css ">
+    <link rel="stylesheet" type="text/css" media="all" href="<?php bloginfo( 'stylesheet_url' ); ?>" />
     <script src="https://kit.fontawesome.com/18a36ed233.js" crossorigin="anonymous"></script>
 
 </head>
@@ -14,14 +14,14 @@
         <a href="#" class="logo">Nana</a>
         <nav>
             <a href="#" class="active">Inici</a>
-            <a href="#">Projectes</a>
-            <a href="#">Sobre mi</a>
-            <a href="#">Contacte</a>
+            <a href="#">Projects</a>
+            <a href="#">About Me</a>
+            <a href="#">Contact</a>
         </nav>
     </header>
     <section class="home">
         <div class="home-img">
-            <img src="../img/principal.png" alt="">
+            <img src="<?php echo get_theme_file_uri('img/principal.png'); ?>" />
         </div>
         <div class="home-content">
             <h1>Hi, It's <span>Nana</span></h1>
@@ -32,7 +32,7 @@
                 <a href="#"><i class="fa-brands fa-github"></i></a>
                 <a href="#"><i class="fa-brands fa-instagram"></i></a>
             </div>
-            <a href="#" class="btn">Contratame</a>
+            <a href="#" class="btn">Hire Me</a>
         </div>
     </section>
     <section>

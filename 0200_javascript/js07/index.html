@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS07</title>
+    <style>
+        body{
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            font-size: ;
+        }
+        #sol{
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background-color: gold;
+            float: left;
+            margin: 1rem;
+        }
+        #lluna{
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            box-shadow: 0.5rem 0 0 silver;
+            float: left;
+            margin: 1rem;
+        }
+        ul{
+            float: right;
+            margin: 0;
+        }
+        li{
+            display: inline-block;
+            margin: 1rem;
+            font-size: 2rem;
+        }
+        #txt{
+            width: 40rem;
+            margin: 3rem auto 1rem auto;
+            clear: both;
+          
+
+        }
+    </style>
+</head>
+<body>
+    <div id="sol"></div>
+    <div id="lluna"></div>
+    <ul>
+        <li id="a">A</li>
+        <li id="aa">AA</li>
+        <li id="aaa">AAA</li>
+
+        
+    </ul>
+
+    <p id="txt">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione porro ipsam animi itaque reprehenderit. Delectus, totam illo magnam iure fugit itaque obcaecati nostrum repellat quaerat facere sequi harum aspernatur ipsum? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Cum beatae laborum quisquam commodi quasi, labore illum tempore unde ea quia harum officia, dolorum modi porro sit in laboriosam sequi pariatur! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci, aliquam odit! Eum magni aliquam error et. In, porro omnis magni voluptate, quae quidem ducimus tenetur hic minima sint voluptatem ipsam. Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis architecto molestias quam veritatis vel et temporibus modi deleniti. Aliquam exercitationem ab quo sed molestiae eligendi ad voluptates, tempore corrupti Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quia tempore aspernatur id in fugiat deleniti ullam excepturi ex quisquam, eius quos velit earum ipsam tempora mollitia obcaecati illum repudiandae sunt.
+    </p>
+</body>
+    <script type="text/javascript" language="javascript">
+        //definim els events
+            document.getElementById("sol").addEventListener("click", sol);
+            document.getElementById("lluna").addEventListener("click", lluna);
+
+        // ceem les funcions
+
+        function sol() {
+            document.body.style.backgroundColor="white";
+            document.body.style.color="black";
+            document.getElementById("a").style.color="black"
+            document.getElementById("aa").style.color="black"
+            document.getElementById("aaa").style.color="black"
+           
+        }
+
+        function lluna() {
+            document.body.style.backgroundColor="black";
+            document.body.style.color="white";
+            document.getElementById("a").style.color="white"
+            document.getElementById("aa").style.color="white"
+            document.getElementById("aaa").style.color="white"
+        }
+
+        //////////////////////////////////////////
+
+        //definim els elements
+            document.getElementById("a").addEventListener("click", reduir);
+            document.getElementById("aa").addEventListener("click", normal);
+            document.getElementById("aaa").addEventListener("click", augmentar);
+
+        //creem les funcións
+
+            function reduir() {
+                document.getElementById("txt").style.fontSize="0.5rem"
+            }
+            function normal() {
+                document.getElementById("txt").style.fontSize="1rem"
+            }
+            function augmentar() {
+                document.getElementById("txt").style.fontSize="2rem"
+            }
+     </script>
+</html>
